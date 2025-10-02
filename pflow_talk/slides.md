@@ -1560,8 +1560,19 @@ Start building your first agent today 🚀
 </div>
 
 ---
-layout: center
-class: text-center
+layout: image-right
+image: /repo_qr.png
+backgroundSize: contain
 ---
 
 # Thank You!
+
+<div class="mt-12">
+
+**Slides & Code:**
+
+Scan to access this presentation and all demo code →
+
+**https://github.com/voglster/pocketflow_talk**
+
+</div>
