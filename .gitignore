@@ -1,0 +1,39 @@
+# Claude Code settings
+.claude/
+
+# Python
+demo/.venv/
+demo/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+demo/.env
+
+# Node
+node_modules/
+pflow_talk/node_modules/
+.pnpm-store/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Slidev
+pflow_talk/.slidev/
+pflow_talk/dist/
